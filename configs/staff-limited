@@ -1,0 +1,1 @@
+%staff ALL=(root) /usr/bin.systemctl status apache2, /usr/bin/tail -n 50 /var/log/appache2/error.log
